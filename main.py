@@ -25,13 +25,29 @@ Final keeps candidate 4: four stars, not five, because the grievance
 has to cost something, and "handle him" lands harder than "bark at
 him" — the dog is not noisy, the dog is professional and being held
 back. One line, well under the 200-character gate.
+
+Revision round (re-read cold): that final reads like a list a human
+wrote for a dog — "food drops regularly, it smells like my humans"
+is evidence, not voice, and "handle him" is vague about what the
+dog actually did wrong. A real Yelp grievance is specific and
+unfair: the humans cause the incident, then punish the reviewer.
+So: concrete perks first (floor snacks, couch ownership), then the
+injustice — they invite the mailman daily, then punish ME for
+barking. The capitalised ME is the dog's indignation doing the work
+"yet nobody will let me" only described.
+
+Second pass on that revision: "daily ... every day" repeats, and
+"invite the mailman over" is wrong — he never comes in, he comes
+to OUR door, which is exactly the territorial insult. Dropping the
+first "daily" and fixing the door makes the grievance precise.
 """
 
 import os
 
 LINE = (
-    "★★★★☆ Food drops regularly, it smells like my humans, and the "
-    "doorbell summons an enemy daily — yet nobody will let me handle him."
+    "★★★★☆ Floor snacks, the couch is mine, humans smell right. "
+    "Docked one star: they invite the mailman to our door every "
+    "day, then punish ME for barking."
 )
 
 
