@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/theo1603/makefun-dog-yelp-1209/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
 [![reward](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/theo1603/makefun-dog-yelp-1209/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
 
-One line: a dog's four-star Yelp review of home — dropped food, familiar smells, a daily doorbell enemy, and one star withheld because nobody will let him handle the intruder. `main.py` writes that line to `/output/entry.txt`.
+One line: "★★★★☆ Floor snacks, the couch is mine, humans smell right. Docked one star: they invite the mailman to our door every day, then punish ME for barking." `main.py` writes that line to `/output/entry.txt`.
 
 ## Run it
 
